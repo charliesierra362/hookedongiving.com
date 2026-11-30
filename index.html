@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WRC's Hooked on Giving | 2026 Recap — $212,000 Raised</title>
+  <title>WRC's Hooked on Giving | Save the Date — May 7, 2027</title>
   <link rel="icon" type="image/png" sizes="32x32" href="favicon.png" />
   <link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -279,6 +279,30 @@
       nav{padding:0 1.5rem}
       .section-inner{padding:0 1.5rem}
     }
+
+    /* SAVE THE DATE — 2027 */
+    #savethedate{padding:7rem 0;background:linear-gradient(180deg,#09151f 0%,var(--river) 50%,#09151f 100%);border-top:1px solid rgba(201,168,76,.2);border-bottom:1px solid rgba(201,168,76,.2)}
+    .std-header{text-align:center;max-width:760px;margin:0 auto 3.5rem}
+    .std-header .divider-gold{margin:1.5rem auto}
+    .std-annual{font-size:.68rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem}
+    .std-date{font-family:'Playfair Display',serif;font-size:clamp(2.8rem,7vw,5.2rem);font-weight:900;line-height:1;color:var(--white);margin-bottom:.6rem}
+    .std-tagline{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(1rem,2.2vw,1.4rem);color:var(--text-light)}
+    .std-schedule{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:960px;margin:0 auto}
+    .std-card{background:linear-gradient(145deg,rgba(17,45,74,.55),rgba(11,26,43,.8));border:1px solid rgba(201,168,76,.2);border-radius:4px;padding:2.2rem 1.5rem;text-align:center;transition:border-color .3s,transform .3s}
+    .std-card:hover{border-color:rgba(201,168,76,.45);transform:translateY(-4px)}
+    .std-card-day{font-size:.65rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+    .std-card-icon{font-size:1.5rem;margin-bottom:.8rem;display:block}
+    .std-card-title{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:var(--cream);line-height:1.25;margin-bottom:.7rem}
+    .std-card-sub{font-size:.65rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem}
+    .std-card-venue{font-family:'Playfair Display',serif;font-style:italic;font-size:.92rem;color:var(--gold-light)}
+    .std-place{text-align:center;margin-top:3.5rem}
+    .std-place-main{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(1.3rem,3vw,2rem);color:var(--cream)}
+    .std-place-sub{font-size:.65rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--text-muted);margin-top:.6rem}
+    .std-footnote{text-align:center;margin-top:3rem;padding-top:2.5rem;border-top:1px solid rgba(201,168,76,.15);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted)}
+    .std-buttons{display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap;margin-top:2rem}
+    .hero-std{display:inline-flex;align-items:center;gap:.7rem;margin-bottom:1.6rem;padding:.6rem 1.4rem;border:1px solid rgba(201,168,76,.45);border-radius:2px;background:rgba(201,168,76,.08);font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);text-decoration:none;animation:fadeUp 1s .15s both ease;transition:background .2s}
+    .hero-std:hover{background:rgba(201,168,76,.16)}
+    @media(max-width:900px){.std-schedule{grid-template-columns:1fr}}
     .reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
     .reveal.visible{opacity:1;transform:none}
   </style>
@@ -305,9 +329,10 @@
       <path d="M22 12Q26 10 30 14" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round"/>
       <path d="M20 4L8 2" stroke="#c9a84c" stroke-width="1" opacity="0.4"/>
     </svg>
-    <div class="nav-logo-text">Hooked on Giving<span>WRC Energy · June 26, 2026</span></div>
+    <div class="nav-logo-text">Hooked on Giving<span>WRC Energy · May 7, 2027</span></div>
   </a>
   <ul class="nav-links">
+    <li><a href="#savethedate">2027</a></li>
     <li><a href="#recap">Recap</a></li>
     <li><a href="#sponsors">Sponsors</a></li>
     <li><a href="#about">About</a></li>
@@ -321,6 +346,7 @@
 </nav>
 
 <div class="mobile-nav" id="mobileNav">
+  <a href="#savethedate" onclick="closeMobile()">2027</a>
   <a href="#recap" onclick="closeMobile()">Recap</a>
   <a href="#sponsors" onclick="closeMobile()">Sponsors</a>
   <a href="#about" onclick="closeMobile()">About</a>
@@ -363,13 +389,67 @@
       <div class="raised-amount">$212,000</div>
       <div class="raised-for">for the Hope Center</div>
     </div>
-    <div class="hero-buttons" style="margin-top:2.5rem">
+    <a href="#savethedate" class="hero-std" style="margin-top:2.2rem">✦ Save the Date · 2nd Annual · May 7, 2027</a>
+    <div class="hero-buttons" style="margin-top:.5rem">
       <a href="https://givebutter.com/c/hooked-on-giving" target="_blank" class="btn btn-primary">Donate</a>
       <a href="#recap" class="btn btn-outline">Watch the Recap</a>
       <a href="#sponsors" class="btn btn-outline">Thank You, Sponsors</a>
     </div>
   </div>
   <div class="hero-scroll" aria-hidden="true"><span>Explore</span><div class="hero-scroll-line"></div></div>
+</section>
+
+<!-- SAVE THE DATE — 2027 -->
+<section id="savethedate">
+  <div class="section-inner">
+    <div class="std-header reveal">
+      <p class="std-annual">WRC Energy Presents · The 2nd Annual</p>
+      <h2 class="section-title" style="margin-bottom:1.2rem">Hooked on <em>Giving</em></h2>
+      <p class="section-label" style="margin-bottom:.8rem">Save the Date</p>
+      <div class="std-date">May 7, 2027</div>
+      <p class="std-tagline">A Day on the River · A Night to Remember</p>
+      <div class="divider-gold"></div>
+    </div>
+
+    <div class="std-schedule">
+      <div class="std-card reveal">
+        <div class="std-card-day">Thu · May 6</div>
+        <span class="std-card-icon">🗓️</span>
+        <div class="std-card-title">Registration<br>&amp; Check-In</div>
+        <div class="std-card-sub">Evening</div>
+        <div class="std-card-venue">The Barn by The Five Deuces</div>
+      </div>
+      <div class="std-card reveal" style="transition-delay:.1s">
+        <div class="std-card-day">Fri · May 7</div>
+        <span class="std-card-icon">🎣</span>
+        <div class="std-card-title">Fishing<br>Tournament</div>
+        <div class="std-card-sub">Morning</div>
+        <div class="std-card-venue">North Platte River</div>
+      </div>
+      <div class="std-card reveal" style="transition-delay:.2s">
+        <div class="std-card-day">Fri · May 7</div>
+        <span class="std-card-icon">🥂</span>
+        <div class="std-card-title">Evening<br>Gala</div>
+        <div class="std-card-sub">Dinner · Auction</div>
+        <div class="std-card-venue">The Barn by The Five Deuces</div>
+      </div>
+    </div>
+
+    <div class="std-place reveal">
+      <div class="std-place-main">North Platte River · Casper, Wyoming</div>
+      <div class="std-place-sub">Blue-Ribbon Waters</div>
+    </div>
+
+    <div class="std-buttons reveal">
+      <a href="mailto:aneubauer@caminoresources.com?subject=Hooked on Giving 2027 - Interest" class="btn btn-primary">Join Us in 2027</a>
+      <a href="mailto:aneubauer@caminoresources.com?subject=Hooked on Giving 2027 - Sponsorship Inquiry" class="btn btn-outline">Sponsorship Inquiry</a>
+    </div>
+
+    <div class="std-footnote reveal">
+      Details will be released in early 2027 &nbsp;·&nbsp; hookedongiving.com<br>
+      <span style="display:block;margin-top:.7rem;text-transform:none;letter-spacing:.05em;font-size:.8rem">April Neubauer · Event Coordinator · <a href="tel:4054380193" style="color:var(--gold);text-decoration:none">405.438.0193</a> · <a href="mailto:aneubauer@caminoresources.com" style="color:var(--gold);text-decoration:none">aneubauer@caminoresources.com</a></span>
+    </div>
+  </div>
 </section>
 
 <!-- ABOUT -->
@@ -527,44 +607,6 @@
   </div>
 </section>
 
-<!-- GALA -->
-<section id="gala">
-  <div class="section-inner">
-    <div class="gala-grid">
-      <div class="reveal">
-        <p class="section-label">Evening Gala</p>
-        <h2 class="section-title">An Elegant Evening<br>Under <em>Wyoming Skies</em></h2>
-        <div class="divider-gold"></div>
-        <p class="section-body">The evening gala is open to everyone — tournament participation is not required. Join us for cocktails, a sit-down dinner, live music, a live auction, and exciting raffles.</p>
-        <div class="coming-soon-badge">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
-          Registration Opens April 13, 2026
-        </div>
-        <div class="gala-amenities">
-          <div class="amenity"><div class="amenity-dot"></div>Cocktail Reception</div>
-          <div class="amenity"><div class="amenity-dot"></div>Sit-Down Dinner</div>
-          <div class="amenity"><div class="amenity-dot"></div>Live Music</div>
-          <div class="amenity"><div class="amenity-dot"></div>Live Auction</div>
-          <div class="amenity"><div class="amenity-dot"></div>Raffle Prizes</div>
-          <div class="amenity"><div class="amenity-dot"></div>5:30 PM · Casper, WY</div>
-        </div>
-        <br>
-        <a href="mailto:aneubauer@caminoresources.com?subject=Hooked on Giving - Gala Inquiry" class="btn btn-outline" style="margin-top:.5rem">Inquire About Gala →</a>
-      </div>
-      <div class="reveal">
-        <div class="gala-card-bg">
-          <div class="gala-date-display">
-            <div class="gala-month">June · 2026</div>
-            <div class="gala-day">26</div>
-            <div class="gala-year">5:30 PM · Casper, Wyoming</div>
-          </div>
-          <p style="text-align:center;font-size:.75rem;color:var(--text-muted);margin-top:1.5rem;letter-spacing:.05em">Full registration details released April 13, 2026.<br>Payment by credit card or check at that time.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- BENEFICIARY -->
 <section id="beneficiary">
   <div class="section-inner">
@@ -644,12 +686,12 @@
           </a>
           <a href="mailto:aneubauer@caminoresources.com?subject=Hooked on Giving 2027 - Interest" class="action-item">
             <span class="action-icon">🎣</span>
-            <div><div class="action-title">Join Us in 2027</div><div class="action-sub">Get on the list for next year's event</div></div>
+            <div><div class="action-title">Join Us in 2027</div><div class="action-sub">Save the date — May 7, 2027</div></div>
             <span class="action-arrow">→</span>
           </a>
           <a href="mailto:aneubauer@caminoresources.com?subject=Hooked on Giving - Gala Inquiry" class="action-item">
             <span class="action-icon">🥂</span>
-            <div><div class="action-title">Inquire About the Gala</div><div class="action-sub">Registration opens April 13, 2026</div></div>
+            <div><div class="action-title">Inquire About the Gala</div><div class="action-sub">May 7, 2027 · The Barn by The Five Deuces</div></div>
             <span class="action-arrow">→</span>
           </a>
           <a href="mailto:aneubauer@caminoresources.com?subject=Hooked on Giving - Sponsorship Inquiry" class="action-item">
@@ -672,8 +714,9 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-top">
-      <div class="footer-logo">Hooked on Giving<span>WRC Energy · $212,000 Raised for the Hope Center · See You in 2027</span></div>
+      <div class="footer-logo">Hooked on Giving<span>WRC Energy · $212,000 Raised for the Hope Center · 2nd Annual · May 7, 2027</span></div>
       <ul class="footer-links">
+        <li><a href="#savethedate">2027</a></li>
         <li><a href="#recap">Recap</a></li>
         <li><a href="#sponsors">Sponsors</a></li>
         <li><a href="#about">About</a></li>
