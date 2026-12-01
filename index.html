@@ -18,6 +18,7 @@
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
+    section[id], div[id] { scroll-margin-top: 92px; }
     body { font-family: 'Raleway', sans-serif; background: var(--navy); color: var(--cream); overflow-x: hidden; }
 
     .water-bg { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; opacity: 0.04; }
@@ -59,18 +60,14 @@
     @keyframes expand{0%{transform:translate(-50%,-50%) scale(0);opacity:.6}100%{transform:translate(-50%,-50%) scale(1);opacity:0}}
     .fly-line{position:absolute;top:28%;left:-5%;width:70%;pointer-events:none;animation:castLine 4s ease-in-out infinite alternate}
     @keyframes castLine{0%{transform:rotate(-8deg) scaleX(.7);opacity:.3}100%{transform:rotate(-3deg) scaleX(1);opacity:.6}}
-    .hero-content{position:relative;z-index:2;padding:2rem;animation:fadeUp 1.2s ease both}
+    .hero-content{position:relative;z-index:2;padding:0 2rem;max-width:860px;animation:fadeUp 1.2s ease both}
     .hero-logo{width:clamp(110px,16vw,170px);height:auto;margin:0 auto 1.5rem;display:block;animation:fadeUp 1s .1s both ease;filter:drop-shadow(0 6px 24px rgba(0,0,0,.4))}
     @keyframes fadeUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
     .hero-eyebrow{font-size:.7rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem;animation:fadeUp 1s .2s both ease}
     .hero-title{font-family:'Playfair Display',serif;font-size:clamp(3rem,8vw,7rem);font-weight:900;line-height:.95;color:var(--white);margin-bottom:.4rem;animation:fadeUp 1s .4s both ease}
     .hero-title em{font-style:italic;color:var(--gold)}
-    .hero-subtitle{font-family:'Playfair Display',serif;font-size:clamp(1.1rem,2.5vw,1.6rem);font-style:italic;color:var(--text-light);margin-bottom:2.5rem;animation:fadeUp 1s .6s both ease}
-    .hero-meta{display:flex;justify-content:center;gap:2.5rem;flex-wrap:wrap;margin-bottom:3rem;animation:fadeUp 1s .8s both ease}
-    .hero-meta-item{text-align:center}
-    .hero-meta-item .label{font-size:.62rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--text-muted);display:block;margin-bottom:.25rem}
-    .hero-meta-item .value{font-size:.95rem;font-weight:600;color:var(--cream)}
-    .hero-divider{display:flex;align-items:center;justify-content:center;gap:1rem;margin-bottom:3rem;animation:fadeUp 1s .9s both ease}
+    .hero-subtitle{font-family:'Playfair Display',serif;font-size:clamp(1.1rem,2.5vw,1.6rem);font-style:italic;color:var(--text-light);margin-bottom:1.4rem;animation:fadeUp 1s .6s both ease}
+    .hero-divider{display:flex;align-items:center;justify-content:center;gap:1rem;margin:1.6rem 0 1.8rem;animation:fadeUp 1s .9s both ease}
     .hero-divider-line{width:60px;height:1px;background:var(--gold);opacity:.4}
     .hero-buttons{display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap;animation:fadeUp 1s 1s both ease}
     .btn{display:inline-block;text-decoration:none;font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:1rem 2.4rem;border-radius:2px;transition:all .25s;cursor:pointer}
@@ -78,9 +75,14 @@
     .btn-primary:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 8px 30px rgba(201,168,76,.3)}
     .btn-outline{border:1px solid rgba(201,168,76,.5);color:var(--gold);background:transparent}
     .btn-outline:hover{border-color:var(--gold);background:rgba(201,168,76,.08);transform:translateY(-2px)}
-    .hero-scroll{position:absolute;bottom:2.5rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.5rem;animation:bounce 2s ease infinite;z-index:2}
+
+    .hero-date{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,3.6rem);font-weight:700;color:var(--gold);line-height:1;margin-bottom:.9rem;animation:fadeUp 1s .55s both ease}
+    .hero-place{font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--text-muted);margin-bottom:2.6rem;animation:fadeUp 1s .7s both ease}
+    .hero-firstyear{font-family:'Playfair Display',serif;font-style:italic;font-size:1rem;color:var(--text-light);margin-top:2.2rem;animation:fadeUp 1s 1.1s both ease}
+    .hero-firstyear strong{font-style:normal;font-weight:700;color:var(--gold)}
+    .hero-scroll{position:absolute;bottom:1.8rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.5rem;animation:bounce 2s ease infinite;z-index:2}
     .hero-scroll span{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--text-muted)}
-    .hero-scroll-line{width:1px;height:40px;background:linear-gradient(to bottom,var(--gold),transparent)}
+    .hero-scroll-line{width:1px;height:32px;background:linear-gradient(to bottom,var(--gold),transparent)}
     @keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
 
     /* PHOTO STRIP — photo1.jpg left, photo2.jpg right */
@@ -238,11 +240,6 @@
     .countdown-unit{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--text-muted);margin-top:.3rem}
     .countdown-sep{font-family:'Playfair Display',serif;font-size:2rem;color:rgba(201,168,76,.3);padding-top:.25rem}
 
-    /* RAISED BANNER (post-event hero) */
-    .raised-banner{margin:1.5rem auto 0;display:inline-block;padding:1.6rem 3rem;border:1px solid rgba(201,168,76,.4);border-radius:4px;background:rgba(201,168,76,.06);animation:fadeUp 1s .9s both ease}
-    .raised-label{font-size:.65rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.4rem}
-    .raised-amount{font-family:'Playfair Display',serif;font-size:clamp(3rem,7vw,5rem);font-weight:900;color:var(--gold);line-height:1}
-    .raised-for{font-family:'Playfair Display',serif;font-style:italic;font-size:1.05rem;color:var(--cream);margin-top:.5rem}
 
     /* RECAP */
     #recap{padding:7rem 0;background:linear-gradient(180deg,var(--navy) 0%,#0a1822 100%)}
@@ -282,27 +279,29 @@
 
     /* SAVE THE DATE — 2027 */
     #savethedate{padding:7rem 0;background:linear-gradient(180deg,#09151f 0%,var(--river) 50%,#09151f 100%);border-top:1px solid rgba(201,168,76,.2);border-bottom:1px solid rgba(201,168,76,.2)}
-    .std-header{text-align:center;max-width:760px;margin:0 auto 3.5rem}
+    .std-header{text-align:center;max-width:680px;margin:0 auto 3.5rem}
     .std-header .divider-gold{margin:1.5rem auto}
-    .std-annual{font-size:.68rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem}
-    .std-date{font-family:'Playfair Display',serif;font-size:clamp(2.8rem,7vw,5.2rem);font-weight:900;line-height:1;color:var(--white);margin-bottom:.6rem}
-    .std-tagline{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(1rem,2.2vw,1.4rem);color:var(--text-light)}
     .std-schedule{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:960px;margin:0 auto}
-    .std-card{background:linear-gradient(145deg,rgba(17,45,74,.55),rgba(11,26,43,.8));border:1px solid rgba(201,168,76,.2);border-radius:4px;padding:2.2rem 1.5rem;text-align:center;transition:border-color .3s,transform .3s}
+    .std-card{background:linear-gradient(145deg,rgba(17,45,74,.55),rgba(11,26,43,.8));border:1px solid rgba(201,168,76,.2);border-radius:4px;padding:2.4rem 1.6rem;text-align:center;transition:border-color .3s,transform .3s}
     .std-card:hover{border-color:rgba(201,168,76,.45);transform:translateY(-4px)}
     .std-card-day{font-size:.65rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
-    .std-card-icon{font-size:1.5rem;margin-bottom:.8rem;display:block}
-    .std-card-title{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:var(--cream);line-height:1.25;margin-bottom:.7rem}
-    .std-card-sub{font-size:.65rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem}
-    .std-card-venue{font-family:'Playfair Display',serif;font-style:italic;font-size:.92rem;color:var(--gold-light)}
-    .std-place{text-align:center;margin-top:3.5rem}
+    .std-icon{width:28px;height:28px;display:block;margin:0 auto 1rem;opacity:.9}
+    .std-card-title{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:var(--cream);line-height:1.3;margin-bottom:.9rem}
+    .std-card-sub{font-size:.65rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.6rem}
+    .std-card-venue{font-family:'Playfair Display',serif;font-style:italic;font-size:.92rem;line-height:1.4;color:var(--gold-light)}
+    .std-place{text-align:center;margin-top:3.2rem}
     .std-place-main{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(1.3rem,3vw,2rem);color:var(--cream)}
     .std-place-sub{font-size:.65rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--text-muted);margin-top:.6rem}
-    .std-footnote{text-align:center;margin-top:3rem;padding-top:2.5rem;border-top:1px solid rgba(201,168,76,.15);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted)}
-    .std-buttons{display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap;margin-top:2rem}
-    .hero-std{display:inline-flex;align-items:center;gap:.7rem;margin-bottom:1.6rem;padding:.6rem 1.4rem;border:1px solid rgba(201,168,76,.45);border-radius:2px;background:rgba(201,168,76,.08);font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);text-decoration:none;animation:fadeUp 1s .15s both ease;transition:background .2s}
-    .hero-std:hover{background:rgba(201,168,76,.16)}
+    .std-footnote{text-align:center;margin-top:3.2rem;padding-top:2.4rem;line-height:1.7;border-top:1px solid rgba(201,168,76,.15);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted)}
+    .std-buttons{display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap;margin-top:2.6rem}
     @media(max-width:900px){.std-schedule{grid-template-columns:1fr}}
+    @media(max-width:600px){
+      .hero{padding:6rem 0 6rem}
+      .hero-place{letter-spacing:.12em;font-size:.66rem;max-width:300px;margin-left:auto;margin-right:auto}
+      .hero-firstyear{margin-top:1.8rem;font-size:.95rem}
+      .hero-scroll{display:none}
+      .hero-buttons{gap:.9rem}
+    }
     .reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
     .reveal.visible{opacity:1;transform:none}
   </style>
@@ -371,30 +370,21 @@
   </svg>
   <div class="hero-content">
     <img src="logo.png" alt="Hooked on Giving logo" class="hero-logo" />
-    <p class="hero-eyebrow">WRC Energy Presents · 2026 Recap</p>
+    <p class="hero-eyebrow">WRC Energy Presents · The 2nd Annual</p>
     <h1 class="hero-title">Hooked<br>on <em>Giving</em></h1>
-    <p class="hero-subtitle">Thank you, Casper — what an incredible first year.</p>
     <div class="hero-divider">
       <div class="hero-divider-line"></div>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="#c9a84c" opacity="0.7" aria-hidden="true"><path d="M12 2C9 4 6 7 6 11c0 3.3 2.7 6 6 7 2-1 6-3.7 6-7 0-4-3-7-6-9z"/></svg>
       <div class="hero-divider-line"></div>
     </div>
-    <div class="hero-meta">
-      <div class="hero-meta-item"><span class="label">Held</span><span class="value">June 26, 2026</span></div>
-      <div class="hero-meta-item"><span class="label">Location</span><span class="value">North Platte River, Casper, WY</span></div>
-      <div class="hero-meta-item"><span class="label">Benefiting</span><span class="value">The Hope Center</span></div>
+    <p class="hero-date">May 7, 2027</p>
+    <p class="hero-subtitle">A Day on the River · A Night to Remember</p>
+    <p class="hero-place">North Platte River · Casper, Wyoming · Benefiting The Hope Center</p>
+    <div class="hero-buttons">
+      <a href="#savethedate" class="btn btn-primary">The 2027 Weekend</a>
+      <a href="#recap" class="btn btn-outline">Watch the 2026 Recap</a>
     </div>
-    <div class="raised-banner">
-      <div class="raised-label">Together We Raised</div>
-      <div class="raised-amount">$212,000</div>
-      <div class="raised-for">for the Hope Center</div>
-    </div>
-    <a href="#savethedate" class="hero-std" style="margin-top:2.2rem">✦ Save the Date · 2nd Annual · May 7, 2027</a>
-    <div class="hero-buttons" style="margin-top:.5rem">
-      <a href="https://givebutter.com/c/hooked-on-giving" target="_blank" class="btn btn-primary">Donate</a>
-      <a href="#recap" class="btn btn-outline">Watch the Recap</a>
-      <a href="#sponsors" class="btn btn-outline">Thank You, Sponsors</a>
-    </div>
+    <p class="hero-firstyear">Our first year raised <strong>$212,000</strong> for the Hope Center.</p>
   </div>
   <div class="hero-scroll" aria-hidden="true"><span>Explore</span><div class="hero-scroll-line"></div></div>
 </section>
@@ -403,32 +393,30 @@
 <section id="savethedate">
   <div class="section-inner">
     <div class="std-header reveal">
-      <p class="std-annual">WRC Energy Presents · The 2nd Annual</p>
-      <h2 class="section-title" style="margin-bottom:1.2rem">Hooked on <em>Giving</em></h2>
-      <p class="section-label" style="margin-bottom:.8rem">Save the Date</p>
-      <div class="std-date">May 7, 2027</div>
-      <p class="std-tagline">A Day on the River · A Night to Remember</p>
+      <p class="section-label">Save the Date</p>
+      <h2 class="section-title">The 2027 <em>Weekend</em></h2>
       <div class="divider-gold"></div>
+      <p class="section-body" style="margin:0 auto">Two days on Wyoming's North Platte — check in Thursday evening, fish Friday morning, and close the weekend at the gala. Full details release in early 2027.</p>
     </div>
 
     <div class="std-schedule">
       <div class="std-card reveal">
         <div class="std-card-day">Thu · May 6</div>
-        <span class="std-card-icon">🗓️</span>
+        <svg class="std-icon" viewBox="0 0 24 24" fill="none" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
         <div class="std-card-title">Registration<br>&amp; Check-In</div>
         <div class="std-card-sub">Evening</div>
         <div class="std-card-venue">The Barn by The Five Deuces</div>
       </div>
       <div class="std-card reveal" style="transition-delay:.1s">
         <div class="std-card-day">Fri · May 7</div>
-        <span class="std-card-icon">🎣</span>
+        <svg class="std-icon" viewBox="0 0 24 24" fill="none" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 12c2.2-3.2 5.3-5 8.5-5 2.6 0 4.6 1.5 6 5-1.4 3.5-3.4 5-6 5-3.2 0-6.3-1.8-8.5-5z"/><path d="M6.5 12 2.5 8.2v7.6z"/><circle cx="17.2" cy="10.4" r=".75" fill="#c9a84c" stroke="none"/></svg>
         <div class="std-card-title">Fishing<br>Tournament</div>
         <div class="std-card-sub">Morning</div>
         <div class="std-card-venue">North Platte River</div>
       </div>
       <div class="std-card reveal" style="transition-delay:.2s">
         <div class="std-card-day">Fri · May 7</div>
-        <span class="std-card-icon">🥂</span>
+        <svg class="std-icon" viewBox="0 0 24 24" fill="none" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16l-8 8z"/><path d="M12 12v7M8 19h8"/></svg>
         <div class="std-card-title">Evening<br>Gala</div>
         <div class="std-card-sub">Dinner · Auction</div>
         <div class="std-card-venue">The Barn by The Five Deuces</div>
